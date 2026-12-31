@@ -1,0 +1,384 @@
+{
+  "settings": {
+    "seed": 142,
+    "max_iter": 100,
+    "n_init": 5,
+    "text_min_df": 5,
+    "gmm_reg_covar": 1e-05
+  },
+  "animals": {
+    "samples": 1000,
+    "scores": [
+      {
+        "clusters": 2,
+        "model": "Custom K-Means",
+        "silhouette": 0.8412108642349283,
+        "inertia": 147.67134093543905,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 2,
+        "model": "sklearn K-Means",
+        "silhouette": 0.8412108642349283,
+        "inertia": 147.67134093543922,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 2,
+        "model": "Gaussian mixture",
+        "silhouette": 0.8412108642349283,
+        "inertia": null,
+        "bic": -207.79495773288747,
+        "converged": true
+      },
+      {
+        "clusters": 3,
+        "model": "Custom K-Means",
+        "silhouette": 0.7984073270631551,
+        "inertia": 77.95617501513195,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 3,
+        "model": "sklearn K-Means",
+        "silhouette": 0.7984073270631551,
+        "inertia": 77.95617501513196,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 3,
+        "model": "Gaussian mixture",
+        "silhouette": 0.7350467345555682,
+        "inertia": null,
+        "bic": -1811.8502260611278,
+        "converged": true
+      },
+      {
+        "clusters": 4,
+        "model": "Custom K-Means",
+        "silhouette": 0.6998211203946635,
+        "inertia": 32.09787007668146,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 4,
+        "model": "sklearn K-Means",
+        "silhouette": 0.6998211203946635,
+        "inertia": 32.09787007668146,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 4,
+        "model": "Gaussian mixture",
+        "silhouette": 0.7007683238074487,
+        "inertia": null,
+        "bic": -2398.426200296707,
+        "converged": true
+      },
+      {
+        "clusters": 5,
+        "model": "Custom K-Means",
+        "silhouette": 0.7649554425985218,
+        "inertia": 19.867475739369958,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 5,
+        "model": "sklearn K-Means",
+        "silhouette": 0.7649554425985218,
+        "inertia": 19.867475739369866,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 5,
+        "model": "Gaussian mixture",
+        "silhouette": 0.7648160426718322,
+        "inertia": null,
+        "bic": -3291.969086215785,
+        "converged": true
+      },
+      {
+        "clusters": 6,
+        "model": "Custom K-Means",
+        "silhouette": 0.7012797255857931,
+        "inertia": 15.525550543997928,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 6,
+        "model": "sklearn K-Means",
+        "silhouette": 0.710711089600482,
+        "inertia": 15.114920020272274,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 6,
+        "model": "Gaussian mixture",
+        "silhouette": 0.7065126205386066,
+        "inertia": null,
+        "bic": -3255.416887699141,
+        "converged": true
+      },
+      {
+        "clusters": 7,
+        "model": "Custom K-Means",
+        "silhouette": 0.6530343803254927,
+        "inertia": 10.772994824900305,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 7,
+        "model": "sklearn K-Means",
+        "silhouette": 0.6530343803254927,
+        "inertia": 10.781804604215555,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 7,
+        "model": "Gaussian mixture",
+        "silhouette": 0.6882633319746194,
+        "inertia": null,
+        "bic": -3216.812679679813,
+        "converged": true
+      },
+      {
+        "clusters": 8,
+        "model": "Custom K-Means",
+        "silhouette": 0.6412263326325373,
+        "inertia": 9.456560844000194,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 8,
+        "model": "sklearn K-Means",
+        "silhouette": 0.6409500515504036,
+        "inertia": 9.464944573360764,
+        "bic": null,
+        "converged": true
+      },
+      {
+        "clusters": 8,
+        "model": "Gaussian mixture",
+        "silhouette": 0.591158202222181,
+        "inertia": null,
+        "bic": -3178.418149473049,
+        "converged": true
+      }
+    ],
+    "selected_counts": {
+      "Custom K-Means": 2,
+      "sklearn K-Means": 2,
+      "Gaussian mixture": 5
+    },
+    "profiles": [
+      {
+        "model": "Custom K-Means",
+        "cluster_id": 0,
+        "size": 600,
+        "weight_mean": 12.852731030911219,
+        "length_mean": 117.17285585269933
+      },
+      {
+        "model": "Custom K-Means",
+        "cluster_id": 1,
+        "size": 400,
+        "weight_mean": 296.2962474127347,
+        "length_mean": 277.6378873117049
+      },
+      {
+        "model": "sklearn K-Means",
+        "cluster_id": 1,
+        "size": 600,
+        "weight_mean": 12.852731030911219,
+        "length_mean": 117.17285585269933
+      },
+      {
+        "model": "sklearn K-Means",
+        "cluster_id": 0,
+        "size": 400,
+        "weight_mean": 296.2962474127347,
+        "length_mean": 277.6378873117049
+      },
+      {
+        "model": "Gaussian mixture",
+        "cluster_id": 4,
+        "size": 200,
+        "weight_mean": 5.642538434770363,
+        "length_mean": 119.83305017207819
+      },
+      {
+        "model": "Gaussian mixture",
+        "cluster_id": 0,
+        "size": 200,
+        "weight_mean": 8.56022779685346,
+        "length_mean": 85.11548314354201
+      },
+      {
+        "model": "Gaussian mixture",
+        "cluster_id": 2,
+        "size": 200,
+        "weight_mean": 24.35542686110983,
+        "length_mean": 146.57003424247782
+      },
+      {
+        "model": "Gaussian mixture",
+        "cluster_id": 1,
+        "size": 200,
+        "weight_mean": 243.35259938893864,
+        "length_mean": 293.6189035577179
+      },
+      {
+        "model": "Gaussian mixture",
+        "cluster_id": 3,
+        "size": 200,
+        "weight_mean": 349.23989543653073,
+        "length_mean": 261.656871065692
+      }
+    ]
+  },
+  "newsgroups": {
+    "posts": 19997,
+    "groups": 20,
+    "scores": [
+      {
+        "representation": "Count",
+        "model": "Custom K-Means",
+        "clusters": 20,
+        "vocabulary": 34534,
+        "dimensions": 50,
+        "explained_variance": 0.9856643871786344,
+        "zero_vectors": 38,
+        "converged": true,
+        "iterations": 70,
+        "nmi": 0.03584480676215748,
+        "ari": 0.0063392510548311,
+        "purity": 0.08196229434415163,
+        "mean_group_concentration": 0.6337615346038115,
+        "occupied_clusters": 20,
+        "closest_groups": [
+          "rec.motorcycles",
+          "sci.electronics"
+        ],
+        "pair_cosine": 0.9998869011775262
+      },
+      {
+        "representation": "Count",
+        "model": "sklearn K-Means",
+        "clusters": 20,
+        "vocabulary": 34534,
+        "dimensions": 50,
+        "explained_variance": 0.9856643871786344,
+        "zero_vectors": 38,
+        "converged": true,
+        "iterations": 24,
+        "nmi": 0.03576501386392707,
+        "ari": 0.006370137370934922,
+        "purity": 0.08186227934190128,
+        "mean_group_concentration": 0.6336615346038115,
+        "occupied_clusters": 20,
+        "closest_groups": [
+          "comp.sys.ibm.pc.hardware",
+          "comp.sys.mac.hardware"
+        ],
+        "pair_cosine": 0.9998771751700286
+      },
+      {
+        "representation": "Count",
+        "model": "Gaussian mixture",
+        "clusters": 20,
+        "vocabulary": 34534,
+        "dimensions": 50,
+        "explained_variance": 0.9856643871786344,
+        "zero_vectors": 38,
+        "converged": false,
+        "iterations": 100,
+        "nmi": 0.03417524968298173,
+        "ari": 0.008264753271877706,
+        "purity": 0.09166374956243437,
+        "mean_group_concentration": 0.28523746238716147,
+        "occupied_clusters": 20,
+        "closest_groups": [
+          "talk.politics.guns",
+          "talk.politics.misc"
+        ],
+        "pair_cosine": 0.9971531086851851
+      },
+      {
+        "representation": "TF-IDF",
+        "model": "Custom K-Means",
+        "clusters": 20,
+        "vocabulary": 34534,
+        "dimensions": 50,
+        "explained_variance": 0.09183597266785956,
+        "zero_vectors": 38,
+        "converged": false,
+        "iterations": 100,
+        "nmi": 0.26276077452780733,
+        "ari": 0.08296640316993205,
+        "purity": 0.2661399209881482,
+        "mean_group_concentration": 0.3383028084252758,
+        "occupied_clusters": 20,
+        "closest_groups": [
+          "sci.med",
+          "sci.space"
+        ],
+        "pair_cosine": 0.9720010112704718
+      },
+      {
+        "representation": "TF-IDF",
+        "model": "sklearn K-Means",
+        "clusters": 20,
+        "vocabulary": 34534,
+        "dimensions": 50,
+        "explained_variance": 0.09183597266785956,
+        "zero_vectors": 38,
+        "converged": true,
+        "iterations": 87,
+        "nmi": 0.2509983709357188,
+        "ari": 0.08082080169027513,
+        "purity": 0.27364104615692353,
+        "mean_group_concentration": 0.3294573219658977,
+        "occupied_clusters": 20,
+        "closest_groups": [
+          "rec.autos",
+          "sci.space"
+        ],
+        "pair_cosine": 0.9765272337292146
+      },
+      {
+        "representation": "TF-IDF",
+        "model": "Gaussian mixture",
+        "clusters": 20,
+        "vocabulary": 34534,
+        "dimensions": 50,
+        "explained_variance": 0.09183597266785956,
+        "zero_vectors": 38,
+        "converged": true,
+        "iterations": 24,
+        "nmi": 0.3025944411645515,
+        "ari": 0.09012172743882542,
+        "purity": 0.30704605690853626,
+        "mean_group_concentration": 0.3898535606820462,
+        "occupied_clusters": 20,
+        "closest_groups": [
+          "rec.autos",
+          "rec.motorcycles"
+        ],
+        "pair_cosine": 0.9922597121800135
+      }
+    ]
+  }
+}
